@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ランダムリンク</title>
+
+<script>
+const urls = [
+  "https://zukan.inazuma.jp/chara_param/?q=hN2ZlpOLmo2gnJeejZ6glpugjIuN3cWk3ZzPyM_Gz87Lz92igg%3D%3D",
+  "https://zukan.inazuma.jp/chara_param/?q=hN2ZlpOLmo2gnJeejZ6glpugjIuN3cWk3ZzPzc_Ny8zOz92igg%3D%3D",
+  "https://zukan.inazuma.jp/chara_param/?q=hN2ZlpOLmo2gnJeejZ6glpugjIuN3cWk3ZzPys_Ny8nHz92igg%3D%3D",
+  "https://zukan.inazuma.jp/chara_param/?q=hN2ZlpOLmo2gnJeejZ6glpugjIuN3cWk3ZzPzs_Pz87Oz92igg%3D%3D",
+];
+
+window.onload = () => {
+  const random = urls[Math.floor(Math.random() * urls.length)];
+  location.replace(random);
+};
+</script>
+
+</head>
+<body>
+<h2>🎲 ランダムで移動中...</h2>
+</body>
+</html>
